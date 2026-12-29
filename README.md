@@ -1,21 +1,24 @@
-# IPL Match Analysis (2008-2025)
+# Superstore Sales Dashboard
 
 ## Goal
-Find which factors are linked with winning IPL matches.
+Find where the store loses money and why.
 
 ## Tools
-Python (pandas, matplotlib), Jupyter Notebook
+Python (pandas), Jupyter Notebook, Power BI
 
 ## Data
-Kaggle "IPL Complete Dataset 2008-2025": 1,169 matches, 19 columns.
+Kaggle Superstore dataset: 9,994 rows, 21 columns.
+Checked for missing values and duplicates (none found).
 
 ## Key findings
-1. Winning the toss gives only a 50.6% chance of winning the match.
-2. Teams that chose to field after winning the toss won 53.4% of matches, compared to 45.2% for those who chose to bat. This is an association, not proof of cause.
-3. Mumbai Indians (151 wins) and Chennai Super Kings (142 wins) are the most successful teams.
-4. AB de Villiers has the most Player of the Match awards (25).
-5. Eden Gardens (77) and Wankhede Stadium (73) hosted the most matches. Wankhede's two name variants were merged.
-6. Matches per season peaked in 2013 (76) and stayed near 60 from 2014 to 2021.
+1. Total sales 2.30M, profit 286.40K (about 12.5% margin).
+2. Tables, Bookcases and Supplies make a loss. Tables is the worst.
+3. Sales peak in Oct-Dec every year.
+4. Discounts of 30% and above are linked to losses.
 
-## Notes
-Venue names were standardized before analysis.
+## Recommendations
+- Require approval for discounts above 20%.
+- Review pricing and discounts on Tables.
+
+## Dashboard
+![Dashboard](dashboard.png)
